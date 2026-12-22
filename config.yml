@@ -1,0 +1,78 @@
+settings:
+  enabled: true
+  interval: 60
+  order: SEQUENTIAL # SEQUENTIAL or RANDOM
+  min-players: 0
+  reset-on-reload: false
+  prefix: "<gradient:#8b5cf6:#ec4899>[AutoAnnouncer]</gradient> "
+  log-to-console: true
+  disabled-worlds: []
+  bypass-permission: "announcer.bypass"
+  allow-player-toggle: true
+  use-placeholder-api: true
+
+default-sound:
+  key: "minecraft:entity.experience_orb.pickup"
+  volume: 1.0
+  pitch: 1.0
+
+borders:
+  header: "<dark_gray><strikethrough>----------------------------------------</strikethrough>"
+  footer: "<dark_gray><strikethrough>----------------------------------------</strikethrough>"
+
+announcements:
+  welcome:
+    enabled: true
+    border: true
+    permission: ""
+    worlds: []
+    sound:
+      key: "minecraft:entity.experience_orb.pickup"
+      volume: 1.0
+      pitch: 1.0
+    chat:
+      - "<gradient:#8b5cf6:#ec4899>Welcome to the server, <player>!</gradient>"
+      - "<gray>Remember to read <click:open_url:'https://example.com/rules'><hover:show_text:'<yellow>Open server rules'>/rules</hover></click>."
+    actionbar: "<aqua>Have fun and enjoy your stay!"
+    title:
+      title: "<gradient:#8b5cf6:#ec4899>Welcome!</gradient>"
+      subtitle: "<gray>Thanks for joining us."
+      fade-in: 10
+      stay: 50
+      fade-out: 10
+
+  vote-reminder:
+    enabled: true
+    border: false
+    permission: ""
+    worlds: []
+    chat:
+      - "<yellow>Don't forget to vote and support the server!"
+    actionbar: ""
+    title:
+      title: ""
+      subtitle: ""
+      fade-in: 10
+      stay: 40
+      fade-out: 10
+
+manual-broadcast:
+  format: "<prefix><gradient:#f59e0b:#ef4444>[Broadcast]</gradient> <white><message>"
+  sound:
+    key: "minecraft:entity.experience_orb.pickup"
+    volume: 1.0
+    pitch: 1.0
+  title:
+    title: "<gold>Server Announcement"
+    subtitle: "<white><message>"
+    fade-in: 10
+    stay: 50
+    fade-out: 10
+
+messages:
+  no-permission: "<red>You don't have permission to do that."
+  reloaded: "<green>AutoAnnouncer configuration reloaded."
+  toggle-on: "<green>Automatic announcements enabled."
+  toggle-off: "<yellow>Automatic announcements disabled."
+  broadcast-sent: "<green>Manual broadcast sent."
+  invalid-id: "<red>Unknown announcement ID: <id>"

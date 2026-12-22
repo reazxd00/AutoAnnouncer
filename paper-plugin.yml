@@ -1,0 +1,13 @@
+name: AutoAnnouncer
+version: '1.0.0'
+main: com.reazxd.autoannouncer.AutoAnnouncer
+description: Configurable MiniMessage automatic and manual announcements.
+api-version: '1.21.11'
+authors:
+  - ReAzXD
+dependencies:
+  server:
+    PlaceholderAPI:
+      load: BEFORE
+      required: false
+      join-classpath: true
